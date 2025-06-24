@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,sCAAsC,CAAA;EAClC,SAAS,EAAE,GAAG;CACjB",
+    "sources": [
+        "userCreate.scss"
+    ],
+    "names": [],
+    "file": "userCreate.css"
+}

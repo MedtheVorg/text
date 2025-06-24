@@ -1,0 +1,3 @@
+/* Core exports */
+export { default as store } from './store';
+export { default as Router } from './router';

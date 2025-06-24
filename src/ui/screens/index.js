@@ -1,0 +1,12 @@
+export { default as Home } from "./home";
+export { default as ErrorBoundary } from "./error";
+export { default as Authentication } from "./authentication";
+export { default as Users } from "./users";
+export { default as Auxiliaries } from "./auxiliaries";
+export { default as AuxiliaryCreate } from "./auxiliaryCreate";
+export { default as Addresses } from "./addresses";
+export { default as AddressCreate } from "./addressCreate";
+export { default as Messages } from "./messages";
+export { default as MessageCreate } from "./messageCreate";
+export { default as UserCreate } from "./userCreate";
+export { default as UserDetails } from "./userDetails";

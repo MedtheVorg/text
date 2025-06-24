@@ -1,0 +1,9 @@
+{
+    "version": 3,
+    "mappings": "AAAA,AAAA,WAAW,CAAC;EACR,SAAS,EAAE,KAAK;CACjB;;AACD,AAAA,kBAAkB,CAAC;EACjB,KAAK,EAAE,KAAK;CACb;;AACD,AAAA,kBAAkB,CAAC;EACjB,KAAK,EAAE,IAAI;CACZ;;AAED,AAAA,QAAQ,CAAC;EACL,OAAO,EAAE,IAAI;EACb,eAAe,EAAE,MAAM;EACvB,WAAW,EAAE,KAAK;EAClB,UAAU,EAAE,MAAM;CACrB",
+    "sources": [
+        "style.scss"
+    ],
+    "names": [],
+    "file": "style.css"
+}
