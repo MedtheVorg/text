@@ -24,4 +24,7 @@ ReactDOM.render(
   document.getElementById('root')
 );
 
+
+
 register();
+console.log("🚀 ~ register:", process.env.REACT_APP_BASE_API_URL)

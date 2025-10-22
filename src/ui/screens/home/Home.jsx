@@ -6,7 +6,7 @@ export default () => (
 
 <BasicLayout current={"1"} bread={"Accueil:"}>
   <div>
-
+  
   </div>
 </BasicLayout>
 );
